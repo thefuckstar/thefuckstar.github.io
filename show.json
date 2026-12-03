@@ -2,14 +2,14 @@
   "showId": "0607d9616601466cbe7d353d71bed144",
   "start": "2026-12-03T21:00:00+03:00",
   "startUnix": 1796320800,
-  "pause": true,
-  "pauseUnix": 1796322801.441033,
+  "pause": false,
+  "pauseUnix": null,
   "pausePosition": 2001.4410328865051,
-  "pausedDuration": 0.0,
+  "pausedDuration": 3528.5691900253296,
   "pauseIntervals": [
     {
       "startUnix": 1796322801.441033,
-      "endUnix": null,
+      "endUnix": 1796326330.010223,
       "position": 2001.4410328865051
     }
   ],
