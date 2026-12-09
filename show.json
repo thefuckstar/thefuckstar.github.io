@@ -1,20 +1,14 @@
 {
-  "showId": "0eac57b6604644068411d2ee76eddb5c",
-  "start": "2026-12-09T21:00:00+03:00",
-  "startUnix": 1796839200,
-  "pause": true,
-  "pauseUnix": 1796839326.82408,
-  "pausePosition": 126.82407999038696,
+  "showId": "f2fc8165dfb442a1950e3d30423a6316",
+  "start": "2026-12-09T21:36:00+03:00",
+  "startUnix": 1796841360.0,
+  "pause": false,
+  "pauseUnix": null,
+  "pausePosition": 0.0,
   "pausedDuration": 0.0,
-  "pauseIntervals": [
-    {
-      "startUnix": 1796839326.82408,
-      "endUnix": null,
-      "position": 126.82407999038696
-    }
-  ],
+  "pauseIntervals": [],
   "movie": "movie.mp4",
-  "size": 1147008930,
+  "size": 2041826980,
   "mime": "video/mp4",
   "url": "https://raspy-cake-1c1a.qwgvpgy.workers.dev"
 }
