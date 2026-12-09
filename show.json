@@ -1,12 +1,18 @@
 {
   "showId": "0eac57b6604644068411d2ee76eddb5c",
   "start": "2026-12-09T21:00:00+03:00",
-  "startUnix": 1796839200.0,
-  "pause": false,
-  "pauseUnix": null,
-  "pausePosition": 0.0,
+  "startUnix": 1796839200,
+  "pause": true,
+  "pauseUnix": 1796839326.82408,
+  "pausePosition": 126.82407999038696,
   "pausedDuration": 0.0,
-  "pauseIntervals": [],
+  "pauseIntervals": [
+    {
+      "startUnix": 1796839326.82408,
+      "endUnix": null,
+      "position": 126.82407999038696
+    }
+  ],
   "movie": "movie.mp4",
   "size": 1147008930,
   "mime": "video/mp4",
