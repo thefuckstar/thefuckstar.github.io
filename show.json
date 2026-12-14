@@ -2,10 +2,10 @@
   "showId": "d0f8a3bc9aae43ef992e3cbb8661c8b1",
   "start": "2026-12-14T23:55:00+03:00",
   "startUnix": 1797281700,
-  "pause": true,
-  "pauseUnix": 1797283399.509116,
+  "pause": false,
+  "pauseUnix": null,
   "pausePosition": 1533.9681570529938,
-  "pausedDuration": 165.54095888137817,
+  "pausedDuration": 235.32952284812927,
   "pauseIntervals": [
     {
       "startUnix": 1797281709.72809,
@@ -19,7 +19,7 @@
     },
     {
       "startUnix": 1797283399.509116,
-      "endUnix": null,
+      "endUnix": 1797283469.29768,
       "position": 1533.9681570529938
     }
   ],
