@@ -2,15 +2,20 @@
   "showId": "d0f8a3bc9aae43ef992e3cbb8661c8b1",
   "start": "2026-12-14T23:55:00+03:00",
   "startUnix": 1797281700,
-  "pause": false,
-  "pauseUnix": null,
-  "pausePosition": 9.728090047836304,
+  "pause": true,
+  "pauseUnix": 1797282275.7127,
+  "pausePosition": 492.1085150241852,
   "pausedDuration": 83.60418486595154,
   "pauseIntervals": [
     {
       "startUnix": 1797281709.72809,
       "endUnix": 1797281793.332275,
       "position": 9.728090047836304
+    },
+    {
+      "startUnix": 1797282275.7127,
+      "endUnix": null,
+      "position": 492.1085150241852
     }
   ],
   "movie": "movie.mp4",
