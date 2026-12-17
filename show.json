@@ -1,28 +1,12 @@
 {
-  "showId": "d0f8a3bc9aae43ef992e3cbb8661c8b1",
-  "start": "2026-12-14T23:55:00+03:00",
-  "startUnix": 1797281700,
+  "showId": "8ebb21669aa546c7adcc5af438ef70b6",
+  "start": "2026-12-17T21:48:00+03:00",
+  "startUnix": 1797533280.0,
   "pause": false,
   "pauseUnix": null,
-  "pausePosition": 1533.9681570529938,
-  "pausedDuration": 235.32952284812927,
-  "pauseIntervals": [
-    {
-      "startUnix": 1797281709.72809,
-      "endUnix": 1797281793.332275,
-      "position": 9.728090047836304
-    },
-    {
-      "startUnix": 1797282275.7127,
-      "endUnix": 1797282357.649474,
-      "position": 492.1085150241852
-    },
-    {
-      "startUnix": 1797283399.509116,
-      "endUnix": 1797283469.29768,
-      "position": 1533.9681570529938
-    }
-  ],
+  "pausePosition": 0.0,
+  "pausedDuration": 0.0,
+  "pauseIntervals": [],
   "movie": "movie.mp4",
   "size": 2029152811,
   "mime": "video/mp4",
